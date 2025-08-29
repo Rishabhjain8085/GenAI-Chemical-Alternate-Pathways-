@@ -11,7 +11,7 @@ This Streamlit app uses Google's Gemini AI to generate **alternative synthetic p
 
 ## 🖥️ Demo
 
-![App Screenshot](screenshot.png) <!-- Add a screenshot if available --><img width="1919" height="908" alt="image" src="https://github.com/user-attachments/assets/f56810e6-057c-4bd7-9240-133a6291ac81" />
+![ <!-- Add a screenshot if available --><img width="1919" height="908" alt="image" src="https://github.com/user-attachments/assets/f56810e6-057c-4bd7-9240-133a6291ac81" />
 
 
 ## 🏗️ How to Run
@@ -58,5 +58,3 @@ C6H5CH2Br + NaCN → C6H5CH2CN + NaBr (Benzyl cyanide synthesis)
 MIT License
 
 ---
-
-**Made with ❤️ for chemists and
